@@ -1,0 +1,4 @@
+# dsh-web-security bundle patch: inserts the skill provider row.
+- insert:
+    - id: web-security-skills
+      name: dsh-web-security

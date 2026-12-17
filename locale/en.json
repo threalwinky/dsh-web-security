@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Web security skills",
+    "description": "Authorized web security research skills: routing, recon, authentication and authorization, injection, SSRF and client-side, uploads and APIs, Microsoft web surfaces, and evidence-backed reporting. Methodology only: no scanners, payloads, or network access."
+  }
+}

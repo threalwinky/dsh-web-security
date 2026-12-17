@@ -1,0 +1,52 @@
+{
+  "name": "dsh-web-security",
+  "version": "0.1.0",
+  "description": "Authorized web security research skill pack for DeepSeek Harness: routing, recon, authentication and authorization, injection, SSRF and client-side, uploads and APIs, Microsoft web surfaces, and evidence-backed reporting.",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/threalwinky/dsh-web-security.git"
+  },
+  "homepage": "https://github.com/threalwinky/dsh-web-security#readme",
+  "bugs": {
+    "url": "https://github.com/threalwinky/dsh-web-security/issues"
+  },
+  "author": "threalwinky",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "skills",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "icon": "icon.svg",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.3",
+    "node": ">=22.19.0"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "security",
+    "web-security",
+    "skills"
+  ],
+  "license": "MIT"
+}

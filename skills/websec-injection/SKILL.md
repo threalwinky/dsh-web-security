@@ -59,6 +59,8 @@ For .NET-specific serializers, ViewState, `BinaryFormatter`, JSON type metadata,
 - Data or state touched; prove impact with synthetic records and no unnecessary extraction.
 - Remediation: parameterization, output encoding, safe template APIs, parser settings, allowlists, signed/encrypted inputs, and least privilege.
 
+For parser disagreements across proxies, caches, or other intermediaries, load `websec-advanced-http`.
+
 ## References
 
 - OWASP WSTG injection and input validation: https://wstg.owasp.org/latest/

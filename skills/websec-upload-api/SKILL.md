@@ -63,6 +63,8 @@ Each hop can change the trust decision: a file accepted by an image resize servi
 - Proof that the effect is bounded to test data and the authorized environment.
 - Remediation: server-side validation, random stored names, isolated storage, safe serving headers, parser isolation, schema and authorization enforcement.
 
+For workflow, state-machine, and race-condition work, load `websec-business-logic`.
+
 ## References
 
 - OWASP File Upload Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html

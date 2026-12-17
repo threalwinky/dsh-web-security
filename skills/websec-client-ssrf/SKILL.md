@@ -69,6 +69,8 @@ Request smuggling and cache poisoning can affect other users. Only test them whe
 - Capture baseline and modified requests, browser console output, the document origin, and any CSP/header evidence.
 - Separate confirmed impact from a hardening observation.
 
+For request smuggling, cache poisoning, Host/forwarded-header trust, and HTTP/2 desync, load `websec-advanced-http`.
+
 ## References
 
 - OWASP SSRF Prevention Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html

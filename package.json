@@ -1,7 +1,7 @@
 {
   "name": "dsh-web-security",
-  "version": "0.1.0",
-  "description": "Authorized web security research skill pack for DeepSeek Harness: routing, recon, authentication and authorization, injection, SSRF and client-side, uploads and APIs, Microsoft web surfaces, and evidence-backed reporting.",
+  "version": "0.2.0",
+  "description": "Authorized general web security research skill pack for DeepSeek Harness: routing and tooling, recon, authentication/authorization, OAuth/OIDC/SAML, injection, SSRF/client-side, advanced HTTP, uploads/APIs, business logic, configuration/crypto, and evidence-backed reporting.",
   "private": true,
   "repository": {
     "type": "git",
@@ -28,7 +28,8 @@
     "locale",
     "icon.svg",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "CHANGELOG.md"
   ],
   "icon": "icon.svg",
   "dsh": {
@@ -46,6 +47,10 @@
     "deepseek-harness",
     "security",
     "web-security",
+    "owasp",
+    "oauth",
+    "saml",
+    "penetration-testing",
     "skills"
   ],
   "license": "MIT"

@@ -1,6 +1,6 @@
 # dsh-web-security
 
-Authorized web security research skills for DeepSeek Harness (DSH). This source-distributed skill bundle contributes methodology through the DSH skill service and does not include scanners, exploit payloads, network tools, or automatic scanning.
+Authorized general web security research skills for DeepSeek Harness (DSH). This source-distributed skill bundle contributes methodology through the DSH skill service and does not include scanners, exploit payloads, network tools, or automatic scanning.
 
 ## Installation
 
@@ -20,14 +20,18 @@ This package is marked private and is distributed from GitHub rather than npm.
 
 | Skill | Purpose |
 |---|---|
-| `websec-router` | Scope/authorization gate, routing, safe workflow, evidence contract |
+| `websec-router` | Scope/authorization gate, routing, WSTG map, safe workflow, evidence contract |
+| `websec-tooling` | Browser/proxy lab, scoped CLI tools, OAST, rate limits, evidence capture |
 | `websec-recon` | Passive and active surface discovery, JavaScript/API inventory, prioritization |
-| `websec-authz` | Authentication, session, JWT/OAuth/OIDC/SAML, role and object authorization |
+| `websec-authz` | Authentication, session, MFA, roles, IDOR/BOLA/BFLA, access boundaries |
+| `websec-oauth-saml` | OAuth/OIDC/SAML/JWT protocol testing, redirect URI, token audience, SSO |
 | `websec-injection` | SQL/NoSQL, command, SSTI, LDAP/XPath, XXE, CRLF, parser differentials |
-| `websec-client-ssrf` | SSRF, redirects, CSRF, CORS, Host/cache/request smuggling, XSS/DOM/CSP |
+| `websec-client-ssrf` | SSRF, redirects, CSRF, CORS, XSS/DOM/CSP, postMessage, browser trust |
+| `websec-advanced-http` | Request smuggling/desync, cache poisoning, Host/forwarded headers, HTTP/2 |
 | `websec-upload-api` | Upload validation, parser chains, REST/GraphQL/WebSocket/SOAP APIs |
-| `websec-microsoft` | SharePoint, Exchange/OWA/EWS/ECP, Microsoft 365 and Entra identity surfaces |
-| `websec-report` | Validation, redacted evidence, severity, remediation, report structure |
+| `websec-business-logic` | Workflow/state-machine flaws, limits, approvals, race conditions |
+| `websec-config-crypto` | Security headers, TLS, exposed files, errors, crypto and token hygiene |
+| `websec-report` | Validation, redacted evidence, coverage ledger, severity, remediation |
 
 ## Usage
 
@@ -39,15 +43,20 @@ Load websec-router and plan an authorized web assessment of the scoped target.
 
 Then let the router select a specialist, or load a specialist directly. In DSH, skills can be loaded by the model when relevant or through the skill command surface. The skills are instructions; they do not create test accounts, send requests, or install tools.
 
-For SharePoint or Exchange web work, start with `websec-microsoft`. For assembly or patch research behind those products, use the separate `dsh-dotnet-skills` bundle and its `dotnetsec-exchange-sharepoint` skill.
+For .NET-specific web or assembly work, use the separate `dsh-dotnet-skills` bundle.
 
 ## Safety and limitations
 
 - Use only on assets you own or are explicitly authorized to test.
 - Respect rate limits, scope exclusions, data-handling rules, and stop conditions.
 - The skills deliberately avoid destructive payloads, credential dumping, persistence, and denial-of-service instructions.
-- Product details, endpoints, update baselines, and deprecation timelines change. Verify current Microsoft, OWASP, and vendor documentation before relying on them.
+- Product details, endpoints, and deprecation timelines change. Verify current OWASP, protocol, and vendor documentation before relying on them.
 - These are methodology notes, not legal advice or a guarantee that a test will be safe.
+
+## Coverage and references
+
+- [OWASP WSTG coverage map](skills/websec-router/references/wstg-coverage.md)
+- [Community skill collections and other sources](skills/websec-router/references/community-sources.md)
 
 ## Sources
 
@@ -59,11 +68,13 @@ The content is an original synthesis of public guidance, including:
 - [OWASP API Security Top 10 2023](https://owasp.org/API-Security/editions/2023/en/0x11-t10/)
 - [PortSwigger Web Security Academy](https://portswigger.net/web-security)
 - [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/)
-- [Microsoft Learn: SharePoint REST](https://learn.microsoft.com/en-us/sharepoint/dev/sp-add-ins/complete-basic-operations-using-sharepoint-rest-endpoints)
-- [Microsoft Learn: Exchange Web Services](https://learn.microsoft.com/en-us/exchange/client-developer/exchange-web-services/explore-the-ews-managed-api-ews-and-web-services-in-exchange)
-- [Microsoft Security Update Guide](https://msrc.microsoft.com/update-guide/)
-- [Microsoft Learn: Exchange build numbers and release dates](https://learn.microsoft.com/en-us/exchange/new-features/build-numbers-and-release-dates)
-- [Microsoft Learn: SharePoint updates](https://learn.microsoft.com/en-us/officeupdates/sharepoint-updates)
+- [RFC 9700: OAuth 2.0 Security Best Current Practice](https://www.rfc-editor.org/rfc/rfc9700.html)
+- [RFC 10017: OAuth 2.0 for Browser-Based Applications](https://www.rfc-editor.org/rfc/rfc10017.html)
+- [OpenID Connect Core 1.0](https://openid.net/specs/openid-connect-core-1_0.html)
+- [WSTG business logic testing](https://wstg.owasp.org/latest/14-Business_Logic/)
+- [PortSwigger: race conditions](https://portswigger.net/web-security/race-conditions)
+- [PortSwigger: request smuggling](https://portswigger.net/web-security/request-smuggling)
+- [PortSwigger: web cache poisoning](https://portswigger.net/web-security/web-cache-poisoning)
 
 ## License
 

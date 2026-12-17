@@ -77,6 +77,8 @@ Collect at least two roles (for example user and admin) and, where relevant, two
 - Record the role, object owner, tenant, route, HTTP method, token audience, and time.
 - If the impact is account takeover or cross-tenant access, stop and notify the user before continuing.
 
+For protocol-level OAuth, OIDC, SAML, and JWT testing, load `websec-oauth-saml`. For workflow and race-condition testing, load `websec-business-logic`.
+
 ## References
 
 - OWASP WSTG authentication and authorization sections: https://wstg.owasp.org/latest/

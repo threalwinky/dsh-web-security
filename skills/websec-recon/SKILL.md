@@ -63,11 +63,7 @@ Prioritize endpoints that cross a trust boundary, handle authentication or autho
 - Keep scanner traffic distinguishable and retain the command, target, time, and result.
 - Do not upload client JavaScript, credentials, cookies, or user data to third-party services without explicit permission.
 
-Useful tool classes: browser developer tools, an intercepting proxy (Burp Suite or ZAP), `curl`/`httpx` for baselines, and scoped content-discovery tools with a measured rate limit. Only use a tool after checking that its license and the engagement permit it.
-
-## Microsoft surfaces
-
-For SharePoint, Exchange, and Microsoft 365, enumerate only the authorized tenant or on-premises role. Record build/version evidence, endpoint families, and authentication schemes, then pass those observations to `websec-microsoft`. Product endpoints and support lifecycles change; verify current Microsoft documentation instead of relying on a fixed list.
+Useful tool classes: browser developer tools, an intercepting proxy (Burp Suite or ZAP), `curl`/`httpx` for baselines, and scoped content-discovery tools with a measured rate limit. Only use a tool after checking that its license and the engagement permit it. For environment preparation and scoped command capture, load `websec-tooling`.
 
 ## Safety and evidence
 
@@ -82,5 +78,3 @@ For SharePoint, Exchange, and Microsoft 365, enumerate only the authorized tenan
 - OWASP WSTG v4.2: https://owasp.org/www-project-web-security-testing-guide/
 - OWASP ASVS: https://asvs.dev/v5.0.0/
 - PortSwigger Web Security Academy: https://portswigger.net/web-security
-- Microsoft SharePoint REST endpoints: https://learn.microsoft.com/en-us/sharepoint/dev/sp-add-ins/complete-basic-operations-using-sharepoint-rest-endpoints
-- Microsoft Exchange Web Services: https://learn.microsoft.com/en-us/exchange/client-developer/exchange-web-services/explore-the-ews-managed-api-ews-and-web-services-in-exchange

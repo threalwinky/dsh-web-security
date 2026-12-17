@@ -1,6 +1,6 @@
 ---
 name: websec-report
-description: "Convert authorized web-security observations into reproducible findings: validate safely, capture redacted evidence, state preconditions and impact, assign severity defensibly, and write an actionable report."
+description: "Convert authorized web-security observations into reproducible findings: validate safely, capture redacted evidence, maintain a coverage ledger, assign severity defensibly, and write an actionable report."
 ---
 
 # Validation, evidence, and reporting
@@ -41,9 +41,21 @@ Redact passwords, tokens, secrets, and personal data. Store evidence in the agre
 1. **Summary:** scope, dates, methodology, and the highest-impact findings.
 2. **Scope and authorization:** targets, excluded systems, constraints, and limitations.
 3. **Findings:** one section per finding with severity, affected endpoint, prerequisites, reproduction, evidence, impact, root cause, remediation, references.
-4. **Coverage:** what was tested, what was not, and why.
+4. **Coverage ledger:** each tested class or hypothesis marked proved, ruled out, blocked, skipped, or not tested, with a reason.
 5. **Hardening observations:** non-vulnerability improvements kept separate from findings.
 6. **Cleanup and retest:** test data removed, open questions, retest instructions.
+
+## Coverage ledger
+
+Keep a ledger while you work, not after. A usable row records the area, status, evidence, and reason:
+
+| Area | Status | Evidence | Reason or next step |
+|---|---|---|---|
+| Object authorization | proved | `findings/idor-orders.md` | Two-account reproduction |
+| Request smuggling | skipped | — | Out of scope; shared front-end |
+| CSP bypass | ruled out | `notes/csp.md` | Tested three contexts; no execution |
+
+Status values: `proved`, `ruled out`, `blocked`, `skipped`, `not tested`. A ruled-out result is valuable coverage; a skipped item must say whether it was a scope, time, access, or safety decision. The WSTG coverage map exposed by `websec-router` is a starting checklist, not a requirement to test everything.
 
 ## Severity
 

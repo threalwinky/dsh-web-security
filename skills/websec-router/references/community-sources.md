@@ -10,3 +10,14 @@ The skills in this bundle are original syntheses. Coverage, routing, and workflo
 - [PortSwigger Web Security Academy](https://portswigger.net/web-security) — vulnerability-class explanations and lab-oriented methodology.
 
 The text in this bundle is written for this pack. No full skill text or code from the upstream collections is copied here. If you reuse content from an upstream project, follow that project's license and attribution requirements.
+
+## Additional references for cloud, GraphQL, and modern client coverage
+
+- GraphQL security: https://graphql.org/learn/security/
+- OWASP GraphQL Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/GraphQL_Cheat_Sheet.html
+- OWASP Cloud-Native Application Security Top 10: https://owasp.org/www-project-cloud-native-application-security-top-10/
+- OWASP WSTG: https://wstg.owasp.org/latest/
+- OWASP DOM-based XSS Prevention: https://cheatsheetseries.owasp.org/cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.html
+- OWASP Content Security Policy Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html
+- MDN `postMessage`: https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage
+- MDN Service Worker API: https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API

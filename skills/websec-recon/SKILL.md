@@ -72,6 +72,8 @@ Useful tool classes: browser developer tools, an intercepting proxy (Burp Suite 
 - Record time, source, confidence, and any test object or file created.
 - Stop at the first sign of shared infrastructure or data belonging to another customer.
 
+For cloud-hosted assets, object storage, CDN/edge, serverless, and metadata exposure, load `websec-cloud-web`. For SPA/JavaScript architecture, source maps, browser storage, and service workers, load `websec-modern-client`.
+
 ## References
 
 - OWASP WSTG information gathering: https://wstg.owasp.org/latest/

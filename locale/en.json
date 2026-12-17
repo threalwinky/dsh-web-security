@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Web security skills",
-    "description": "Authorized general web security research skills: routing and tooling, recon, authentication and authorization, OAuth/OIDC/SAML, injection, SSRF and client-side, advanced HTTP, uploads and APIs, business logic, configuration and cryptography, and evidence-backed reporting. Methodology only: no scanners, payloads, or network access."
+    "description": "Authorized general web security research skills: routing and tooling, recon, authentication and authorization, OAuth/OIDC/SAML, injection, SSRF and client-side, advanced HTTP, uploads and APIs, GraphQL, cloud-hosted web assets, modern client/SPA, business logic, configuration and cryptography, and evidence-backed reporting. Methodology only: no scanners, payloads, or network access."
   }
 }

@@ -27,12 +27,15 @@ If any item is missing, pause and ask the user. A public endpoint is not automat
 |---|---|
 | Lab setup, browser/proxy configuration, scoped CLI tools, OAST, evidence capture | `websec-tooling` |
 | Assets, endpoints, JavaScript, APIs, technology fingerprinting | `websec-recon` |
+| Cloud-hosted assets, object storage, CDN/edge, serverless/API gateways, metadata/IMDS, IAM, build artifacts | `websec-cloud-web` |
 | Login, sessions, MFA, roles, IDOR/BOLA, BFLA | `websec-authz` |
 | OAuth/OIDC/SAML/JWT at the protocol level | `websec-oauth-saml` |
 | SQL/NoSQL, command, template, LDAP/XPath, XXE, CRLF, deserialization, parser differentials | `websec-injection` |
-| SSRF, redirects, CSRF, CORS, XSS/DOM/CSP, postMessage, browser-side trust | `websec-client-ssrf` |
+| SSRF, redirects, CSRF, CORS, classic XSS/DOM, browser-side trust | `websec-client-ssrf` |
+| SPA/JavaScript bundles, source maps, browser storage/auth, CSP/Trusted Types, postMessage, service workers, third-party scripts | `websec-modern-client` |
 | Request smuggling/desync, cache poisoning/deception, Host/forwarded headers, HTTP/2 | `websec-advanced-http` |
-| File uploads, archive/document parsers, REST/GraphQL/WebSocket/SOAP APIs | `websec-upload-api` |
+| File uploads, archive/document parsers, REST/WebSocket/SOAP APIs | `websec-upload-api` |
+| GraphQL endpoint, schema, operations, subscriptions, federation | `websec-graphql` |
 | Workflow, state-machine, business-logic, and race-condition testing | `websec-business-logic` |
 | Security headers, TLS, exposed files, error handling, crypto and token hygiene | `websec-config-crypto` |
 | Validation, evidence, coverage ledger, severity, remediation, final report | `websec-report` |
@@ -42,7 +45,7 @@ Route to the narrowest skill that covers the next question. Load a second skill 
 ## Default workflow
 
 1. **Normalize scope.** Turn the authorization into an allowlist and record it in the working notes. Set up the browser, proxy, and evidence location with `websec-tooling`.
-2. **Inventory without noise.** Use `websec-recon`; establish baselines for unauthenticated and authenticated states.
+2. **Inventory without noise.** Use `websec-recon`; establish baselines for unauthenticated and authenticated states. Add `websec-cloud-web` for cloud-hosted assets and `websec-modern-client` for SPA/JavaScript architecture.
 3. **Map identity and access.** Use `websec-authz` to build the role/object matrix before testing exotic bugs. Use `websec-oauth-saml` when the identity path involves OAuth, OIDC, SAML, or JWT.
 4. **Test hypotheses one at a time.** Use the specialist for the suspected class, with minimal probes and an explicit expected-vs-observed signal.
 5. **Confirm impact safely.** Use test accounts and owned records. Do not read, change, or exfiltrate data beyond the minimum needed to prove the claim.

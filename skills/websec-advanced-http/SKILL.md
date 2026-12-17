@@ -82,6 +82,8 @@ Report the observation without continuing to weaponize it.
 - Why it crosses a trust boundary and who could be affected.
 - Test environment, request count, and cleanup/stop confirmations.
 
+For CDN/edge and cloud-hosted origin configuration, load `websec-cloud-web`.
+
 ## References
 
 - PortSwigger request smuggling: https://portswigger.net/web-security/request-smuggling

@@ -69,7 +69,7 @@ Request smuggling and cache poisoning can affect other users. Only test them whe
 - Capture baseline and modified requests, browser console output, the document origin, and any CSP/header evidence.
 - Separate confirmed impact from a hardening observation.
 
-For request smuggling, cache poisoning, Host/forwarded-header trust, and HTTP/2 desync, load `websec-advanced-http`.
+For request smuggling, cache poisoning, Host/forwarded-header trust, and HTTP/2 desync, load `websec-advanced-http`. For SPA/JavaScript bundles, source maps, browser storage, service workers, and third-party scripts, load `websec-modern-client`.
 
 ## References
 

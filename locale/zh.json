@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Web 安全技能",
-    "description": "面向授权通用 Web 安全研究的技能包：路由与工具、侦察、认证与授权、OAuth/OIDC/SAML、注入、SSRF 与客户端、高级 HTTP、上传与 API、业务逻辑、配置与密码学，以及证据化报告。仅提供方法论，不含扫描器、载荷或网络访问。"
+    "description": "面向授权通用 Web 安全研究的技能包：路由与工具、侦察、认证与授权、OAuth/OIDC/SAML、注入、SSRF 与客户端、高级 HTTP、上传与 API、GraphQL、云端 Web 资产、现代客户端/SPA、业务逻辑、配置与密码学，以及证据化报告。仅提供方法论，不含扫描器、载荷或网络访问。"
   }
 }

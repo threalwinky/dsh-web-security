@@ -23,12 +23,15 @@ This package is marked private and is distributed from GitHub rather than npm.
 | `websec-router` | Scope/authorization gate, routing, WSTG map, safe workflow, evidence contract |
 | `websec-tooling` | Browser/proxy lab, scoped CLI tools, OAST, rate limits, evidence capture |
 | `websec-recon` | Passive and active surface discovery, JavaScript/API inventory, prioritization |
+| `websec-cloud-web` | Object storage, CDN/edge, serverless/API gateways, metadata/IMDS, IAM, secrets |
 | `websec-authz` | Authentication, session, MFA, roles, IDOR/BOLA/BFLA, access boundaries |
 | `websec-oauth-saml` | OAuth/OIDC/SAML/JWT protocol testing, redirect URI, token audience, SSO |
 | `websec-injection` | SQL/NoSQL, command, SSTI, LDAP/XPath, XXE, CRLF, parser differentials |
 | `websec-client-ssrf` | SSRF, redirects, CSRF, CORS, XSS/DOM/CSP, postMessage, browser trust |
+| `websec-modern-client` | SPA/JS bundles, source maps, browser auth/storage, CSP/Trusted Types, service workers, third-party supply chain |
 | `websec-advanced-http` | Request smuggling/desync, cache poisoning, Host/forwarded headers, HTTP/2 |
-| `websec-upload-api` | Upload validation, parser chains, REST/GraphQL/WebSocket/SOAP APIs |
+| `websec-upload-api` | Upload validation, parser chains, REST/WebSocket/SOAP APIs |
+| `websec-graphql` | GraphQL endpoint/schema, field authorization, aliases/batching, subscriptions, federation |
 | `websec-business-logic` | Workflow/state-machine flaws, limits, approvals, race conditions |
 | `websec-config-crypto` | Security headers, TLS, exposed files, errors, crypto and token hygiene |
 | `websec-report` | Validation, redacted evidence, coverage ledger, severity, remediation |
@@ -68,6 +71,11 @@ The content is an original synthesis of public guidance, including:
 - [OWASP API Security Top 10 2023](https://owasp.org/API-Security/editions/2023/en/0x11-t10/)
 - [PortSwigger Web Security Academy](https://portswigger.net/web-security)
 - [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/)
+- [GraphQL security](https://graphql.org/learn/security/)
+- [OWASP GraphQL Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/GraphQL_Cheat_Sheet.html)
+- [OWASP Cloud-Native Application Security Top 10](https://owasp.org/www-project-cloud-native-application-security-top-10/)
+- [OWASP DOM-based XSS Prevention](https://cheatsheetseries.owasp.org/cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.html)
+- [OWASP Content Security Policy Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html)
 - [RFC 9700: OAuth 2.0 Security Best Current Practice](https://www.rfc-editor.org/rfc/rfc9700.html)
 - [RFC 10017: OAuth 2.0 for Browser-Based Applications](https://www.rfc-editor.org/rfc/rfc10017.html)
 - [OpenID Connect Core 1.0](https://openid.net/specs/openid-connect-core-1_0.html)

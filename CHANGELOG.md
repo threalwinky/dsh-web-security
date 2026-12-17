@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0 - 2026-12-18
+
+- Added `websec-cloud-web`, `websec-graphql`, and `websec-modern-client`.
+- Updated routing, the WSTG coverage map, README, metadata, and cross-references.
+
 ## 0.2.0 - 2026-12-18
 
 - Added `websec-tooling`, `websec-config-crypto`, `websec-advanced-http`, `websec-oauth-saml`, and `websec-business-logic`.
